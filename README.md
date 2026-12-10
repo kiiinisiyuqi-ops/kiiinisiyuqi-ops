@@ -1,6 +1,3 @@
-<!--
-**kiiinisiyuqi-ops/kiiinisiyuqi-ops** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-
 # Hi, I'm Siyuqi (Kenny) He 👋
 
 I'm a graduate student in **Quantitative Methods in the Social Sciences (QMSS)** at **Columbia University**. I use econometrics, machine learning and NLP to study how media attention and policy shape financial markets, with a focus on **climate finance**.
@@ -26,4 +23,4 @@ I'm a graduate student in **Quantitative Methods in the Social Sciences (QMSS)**
 - B.S., Economics, Minor in Mathematics — Kean University
 
 ## 📫 Contact
-[LinkedIn](www.linkedin.com/in/siyuqi（kenny）-he-19645a3a6) · [Email](mailto:kiiinisiyuqi@gmail.com)
+[LinkedIn](你的LinkedIn链接) · [Email](mailto:你的邮箱)
